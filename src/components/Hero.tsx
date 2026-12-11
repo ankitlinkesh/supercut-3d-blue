@@ -31,7 +31,7 @@ export function Hero() {
           onUpdate: (st) => (heroState.progress = st.progress),
         },
       });
-      tl.to(".hero__copy", { yPercent: -18, opacity: 0, ease: "none", duration: 0.45 }, 0)
+      tl.to(".hero__copy", { yPercent: -18, opacity: 0, ease: "none", duration: 0.16 }, 0)
         .to(".hero__meta", { opacity: 0, ease: "none", duration: 0.25 }, 0)
         .to(".hero__still", { scale: 1.6, opacity: 0, ease: "none", duration: 1 }, 0)
         .fromTo(".hero__end", { opacity: 0, y: 40 }, { opacity: 1, y: 0, ease: "none", duration: 0.15 }, 0.5)

@@ -32,14 +32,16 @@ function Rig({ onReady }: { onReady: () => void }) {
     intro.current = Math.min(1, intro.current + dt / 1.6);
     const ease = 1 - Math.pow(1 - intro.current, 4);
     const p = heroState.progress;
-    const centreOn = smooth(0.02, 0.32, p); // slides to the middle as the copy leaves
-    const apart = smooth(0.3, 0.66, p); // then the camera comes apart, and holds
+    const centreOn = smooth(0.16, 0.38, p); // waits until the copy (gone by 0.16) has left: navy camera over navy text hides it
+    const apart = smooth(0.36, 0.66, p); // then the camera comes apart, and holds
     const t = state.clock.elapsedTime;
     const px = isTouch ? 0 : state.pointer.x;
     const py = isTouch ? 0 : state.pointer.y;
 
     // Lens points along model +X. Yaw -2.3 aims it to the front-left; the exploded view turns side-on.
-    const baseX = narrow ? 0 : 2.15;
+    // desktop intro: keep the rig in the right ~40% so it never sits on the navy headline
+    const vw = state.viewport.width;
+    const baseX = narrow ? 0 : vw * 0.29;
     const baseY = narrow ? (size.height > size.width * 1.4 ? 1.45 : 1.05) : 0.55;
     // once apart, shift so the camera body (which sits behind the rig's centre) lands mid-screen
     const x = THREE.MathUtils.lerp(THREE.MathUtils.lerp(baseX, 0, centreOn), -0.19 * g.scale.x, apart);
@@ -53,7 +55,8 @@ function Rig({ onReady }: { onReady: () => void }) {
     g.rotation.x += (pitch - g.rotation.x) * k;
     // fit the 0.8 m rig to the visible width (portrait phones are narrow)
     const base = Math.min(5.4, (state.viewport.width * 0.82) / 0.8);
-    const s = THREE.MathUtils.lerp(base, base * (narrow ? 0.85 : 0.95), apart);
+    const introS = narrow ? base : Math.min(base, (vw * 0.4) / 0.8);
+    const s = THREE.MathUtils.lerp(THREE.MathUtils.lerp(introS, base, centreOn), base * (narrow ? 0.85 : 0.95), apart);
     g.scale.setScalar(g.scale.x + (s - g.scale.x) * k);
     explode.current += (apart - explode.current) * k;
     // half the visible frame at the model's depth, converted to model units
@@ -82,13 +85,13 @@ function Floor({ narrow }: { narrow: boolean }) {
         resolution={512}
         blur={[400, 120]}
         mixBlur={1}
-        mixStrength={18}
+        mixStrength={3}
         roughness={0.9}
         depthScale={1}
         minDepthThreshold={0.4}
         maxDepthThreshold={1.3}
-        color="#0b0a0f"
-        metalness={0.6}
+        color="#e6ecf7"
+        metalness={0.15}
         mirror={0}
       />
     </mesh>
@@ -108,8 +111,8 @@ export default function HeroScene({ active, onReady }: { active: boolean; onRead
         gl.toneMappingExposure = 1.3;
       }}
     >
-      <color attach="background" args={["#07060a"]} />
-      <fog attach="fog" args={["#07060a", 10, 24]} />
+      <color attach="background" args={["#f3f6fc"]} />
+      <fog attach="fog" args={["#f3f6fc", 10, 24]} />
       <StudioLights />
       <directionalLight position={[2, 3, 6]} intensity={1.6} color="#f4f0ff" />
       <Suspense fallback={null}>

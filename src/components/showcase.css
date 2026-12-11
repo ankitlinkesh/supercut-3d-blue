@@ -1,6 +1,6 @@
 .kit {
   display: grid; grid-template-columns: 1.45fr 1fr; min-height: 100vh;
-  background: radial-gradient(120% 80% at 30% 50%, #141019 0%, var(--ink) 70%);
+  background: radial-gradient(120% 80% at 30% 50%, #e3ecff 0%, var(--base) 70%);
   border-top: 1px solid var(--line);
 }
 .kit__stage { position: relative; min-height: 80vh; }
@@ -9,11 +9,11 @@
 .kit__hint { position: absolute; left: var(--gutter); bottom: 28px; }
 .kit__panel { display: flex; flex-direction: column; justify-content: center; padding: clamp(60px, 8vw, 120px) var(--gutter); border-left: 1px solid var(--line); }
 .kit__title { margin-top: 18px; font-size: clamp(2.6rem, 5vw, 5.4rem); }
-.kit__lede { margin-top: 20px; max-width: 36ch; color: #c9c6cf; }
+.kit__lede { margin-top: 20px; max-width: 36ch; color: var(--soft); }
 .kit__list { margin-top: 36px; border-top: 1px solid var(--line); }
 .kit__list button { display: flex; align-items: center; gap: 16px; width: 100%; padding: 15px 0; border-bottom: 1px solid var(--line); text-align: left; transition: color 0.3s, padding 0.5s var(--ease); }
 .kit__list button:hover { padding-left: 8px; }
-.kit__list button.is-on { color: var(--lime); padding-left: 8px; }
+.kit__list button.is-on { color: var(--blue); padding-left: 8px; }
 .kit__n { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; box-shadow: inset 0 0 0 1px currentColor; font-family: var(--mono); font-size: 12px; }
 .kit__l { font-size: 18px; font-weight: 600; }
 .kit__detail { margin-top: 28px; min-height: 120px; }
@@ -23,12 +23,12 @@
 .kit-spot {
   position: relative;
   display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
-  background: rgba(7, 6, 10, 0.55); backdrop-filter: blur(6px);
-  box-shadow: inset 0 0 0 1.5px var(--paper); color: var(--paper);
+  background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(6px);
+  box-shadow: inset 0 0 0 1.5px var(--text); color: var(--text);
   font-family: var(--mono); font-size: 12px; transition: background-color 0.3s, color 0.3s, transform 0.4s var(--ease);
 }
-.kit-spot::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(238, 236, 229, 0.35); animation: spot 2.4s var(--ease) infinite; }
-.kit-spot:hover, .kit-spot.is-on { background: var(--lime); color: var(--ink); box-shadow: none; transform: scale(1.12); }
+.kit-spot::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(31, 79, 255, 0.35); animation: spot 2.4s var(--ease) infinite; }
+.kit-spot:hover, .kit-spot.is-on { background: var(--blue); color: var(--base); box-shadow: none; transform: scale(1.12); }
 @keyframes spot { from { transform: scale(0.8); opacity: 1; } to { transform: scale(1.6); opacity: 0; } }
 
 @media (max-width: 900px) {

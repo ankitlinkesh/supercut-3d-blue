@@ -1,4 +1,4 @@
-.skip { position: fixed; left: 12px; top: -60px; z-index: 200; background: var(--lime); color: var(--ink); padding: 10px 16px; border-radius: 6px; }
+.skip { position: fixed; left: 12px; top: -60px; z-index: 200; background: var(--blue); color: var(--base); padding: 10px 16px; border-radius: 6px; }
 .skip:focus { top: 12px; }
 
 .logo { display: block; width: 132px; aspect-ratio: 655 / 136; }
@@ -15,18 +15,18 @@
   transition: transform 0.6s var(--ease), background-color 0.4s, backdrop-filter 0.4s;
 }
 .hdr.is-hidden { transform: translateY(-100%); }
-.hdr.is-solid { background: rgba(7, 6, 10, 0.72); backdrop-filter: blur(14px) saturate(1.2); }
-.hdr__logo { color: var(--paper); justify-self: start; }
-.hdr__nav { display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: rgba(238, 236, 229, 0.06); box-shadow: inset 0 0 0 1px var(--line); backdrop-filter: blur(10px); }
+.hdr.is-solid { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(14px) saturate(1.2); }
+.hdr__logo { color: var(--text); justify-self: start; }
+.hdr__nav { display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: rgba(255, 255, 255, 0.6); box-shadow: inset 0 0 0 1px var(--line); backdrop-filter: blur(10px); }
 .hdr__link { display: block; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; overflow: hidden; height: 37px; }
 .hdr__link span { display: block; position: relative; transition: transform 0.5s var(--ease); }
-.hdr__link span::after { content: attr(data-text); position: absolute; left: 0; top: 100%; padding-top: 8px; color: var(--lime); }
+.hdr__link span::after { content: attr(data-text); position: absolute; left: 0; top: 100%; padding-top: 8px; color: var(--blue); }
 .hdr__link:hover span, .hdr__link:focus-visible span { transform: translateY(calc(-100% - 8px)); }
 .hdr__end { justify-self: end; display: flex; align-items: center; gap: 10px; }
-.hdr__cta { padding: 11px 20px; border-radius: 999px; background: var(--lime); color: var(--ink); font-size: 14px; font-weight: 650; transition: background-color 0.3s; }
-.hdr__cta:hover { background: var(--paper); }
-.hdr__burger { display: none; width: 46px; height: 46px; border-radius: 50%; background: var(--paper); position: relative; }
-.hdr__burger i { position: absolute; left: 14px; right: 14px; height: 2px; background: var(--ink); transition: transform 0.5s var(--ease); }
+.hdr__cta { padding: 11px 20px; border-radius: 999px; background: var(--blue); color: var(--base); font-size: 14px; font-weight: 650; transition: background-color 0.3s; }
+.hdr__cta:hover { background: var(--text); }
+.hdr__burger { display: none; width: 46px; height: 46px; border-radius: 50%; background: var(--text); position: relative; }
+.hdr__burger i { position: absolute; left: 14px; right: 14px; height: 2px; background: var(--base); transition: transform 0.5s var(--ease); }
 .hdr__burger i:first-child { top: 19px; }
 .hdr__burger i:last-child { top: 25px; }
 .hdr__burger.is-open i:first-child { transform: translateY(3px) rotate(45deg); }
@@ -43,7 +43,7 @@
 /* ---------- overlay menu ---------- */
 .menu {
   position: fixed; inset: 0; z-index: 90; display: flex; flex-direction: column; justify-content: space-between;
-  padding: 108px var(--gutter) 28px; background: var(--ink);
+  padding: 108px var(--gutter) 28px; background: var(--base);
   clip-path: inset(0 0 100% 0); transition: clip-path 0.8s var(--ease), visibility 0s 0.8s; visibility: hidden;
 }
 .menu.is-open { clip-path: inset(0 0 0 0); visibility: visible; transition: clip-path 0.8s var(--ease); }
@@ -57,7 +57,7 @@
 .menu.is-open .menu__nav a { opacity: 1; transform: none; }
 .menu__n { font-family: var(--mono); font-size: 12px; color: var(--mute); }
 .menu__t { font-weight: 800; font-variation-settings: "wdth" 125; text-transform: uppercase; font-size: clamp(2.6rem, 9vw, 6.5rem); line-height: 0.95; letter-spacing: -0.02em; }
-.menu__nav a:hover { color: var(--lime); }
+.menu__nav a:hover { color: var(--blue); }
 .menu__nav img { position: absolute; right: 0; top: 50%; width: clamp(90px, 16vw, 220px); aspect-ratio: 16 / 10; object-fit: cover; border-radius: 6px; transform: translateY(-50%) scale(0.85); opacity: 0; transition: opacity 0.4s, transform 0.6s var(--ease); pointer-events: none; }
 .menu__nav a:hover img { opacity: 1; transform: translateY(-50%) scale(1); }
 .menu__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }

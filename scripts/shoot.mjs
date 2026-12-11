@@ -45,13 +45,13 @@ for (const [name, at] of points) {
   await page.evaluate(async (at) => {
     const pinRange = (sel) => {
       const el = document.querySelector(sel);
-      const box = el.parentElement.classList.contains("pin-spacer") ? el.parentElement : el;
+      const box = el.parentElement?.classList.contains("pin-spacer") ? el.parentElement : el;
       return { top: box.getBoundingClientRect().top + scrollY, len: box.offsetHeight - innerHeight };
     };
     let y = 0;
     if (typeof at === "number") y = at;
     else if (at.startsWith("top:")) y = (document.querySelector("#top").offsetHeight - innerHeight) * +at.slice(4);
-    else if (at.startsWith("case:")) { const r = pinRange(".cs__pin"); y = r.top + r.len * +at.slice(5); }
+    else if (at.startsWith("case:")) { const r = pinRange(".cs3"); y = r.top + r.len * +at.slice(5); }
     else if (at.startsWith("proc:")) { const r = pinRange(".pr__pin"); y = r.top + r.len * +at.slice(5); }
     else y = document.querySelector(at).getBoundingClientRect().top + scrollY;
     window.scrollTo(0, y);

@@ -6,9 +6,9 @@
 .faq__icon::before, .faq__icon::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: currentColor; transition: transform 0.5s var(--ease); }
 .faq__icon::after { transform: rotate(90deg); }
 .faq__item.is-open .faq__icon::after { transform: rotate(0); }
-.faq__item.is-open button { color: var(--lime); }
+.faq__item.is-open button { color: var(--blue); }
 .faq__a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.6s var(--ease); }
-.faq__a p { overflow: hidden; color: #c9c6cf; max-width: 60ch; }
+.faq__a p { overflow: hidden; color: var(--soft); max-width: 60ch; }
 .faq__item.is-open .faq__a { grid-template-rows: 1fr; }
 .faq__item.is-open .faq__a p { padding-bottom: 24px; }
 @media (max-width: 800px) { .faq { grid-template-columns: 1fr; } }

@@ -1,5 +1,5 @@
-.ft { background: var(--lime); color: var(--ink); overflow: hidden; }
-.ft .label { color: rgba(7, 6, 10, 0.6); }
+.ft { background: var(--blue); color: var(--base); overflow: hidden; }
+.ft .label { color: rgba(255, 255, 255, 0.72); }
 .ft__top { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; padding-block: clamp(70px, 8vw, 120px) 40px; }
 .ft__big { display: inline-block; margin-top: 14px; font-size: clamp(2rem, 4.4vw, 4.6rem); font-weight: 750; letter-spacing: -0.04em; line-height: 1; transition: transform 0.6s var(--ease); }
 .ft__big:hover { transform: translateX(12px); }
@@ -8,9 +8,9 @@
 .ft__cols .label { margin-bottom: 6px; }
 .ft__top-btn { text-align: left; }
 .ft__word { padding-inline: var(--gutter); }
-.ft__word .logo__mark { width: 100%; height: auto; aspect-ratio: 655 / 136; background: var(--ink); }
-.ft__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 22px 26px; font-size: 12px; color: rgba(7, 6, 10, 0.7); }
-.ft :focus-visible { outline-color: var(--ink); }
+.ft__word .logo__mark { width: 100%; height: auto; aspect-ratio: 655 / 136; background: var(--base); }
+.ft__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 22px 26px; font-size: 12px; color: rgba(255, 255, 255, 0.78); }
+.ft :focus-visible { outline-color: var(--base); }
 @media (max-width: 900px) {
   .ft__top { grid-template-columns: 1fr; }
   .ft__cols { grid-template-columns: 1fr 1fr; }

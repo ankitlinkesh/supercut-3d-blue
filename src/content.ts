@@ -90,7 +90,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "quote starts",
     timeline: "5 weeks, concept to master",
     image: "/img/cases/policy-launch.webp",
-    accent: "#BED817",
+    accent: "#1F4FFF",
     tone: "#16130f",
   },
   {
@@ -111,7 +111,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "procedure errors",
     timeline: "4 weeks",
     image: "/img/cases/plant-maintenance.webp",
-    accent: "#F9486B",
+    accent: "#E5385B",
     tone: "#0d1114",
   },
   {
@@ -132,7 +132,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "volunteers trained",
     timeline: "3 weeks",
     image: "/img/cases/hands-only-cpr.webp",
-    accent: "#9EC5FF",
+    accent: "#0A84D6",
     tone: "#0c0f17",
   },
   {
@@ -153,7 +153,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "views in week one",
     timeline: "6 weeks",
     image: "/img/cases/beverage-launch.webp",
-    accent: "#FFB23F",
+    accent: "#E07B00",
     tone: "#160f0a",
   },
   {
@@ -174,7 +174,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "status tickets",
     timeline: "3 weeks",
     image: "/img/cases/logistics-tracking.webp",
-    accent: "#7CF0C8",
+    accent: "#0E9F7E",
     tone: "#0a1210",
   },
   {
@@ -195,7 +195,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "completed applications",
     timeline: "4 weeks",
     image: "/img/cases/loan-application.webp",
-    accent: "#BED817",
+    accent: "#1F4FFF",
     tone: "#12101a",
   },
   {
@@ -216,7 +216,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "course completion",
     timeline: "5 weeks",
     image: "/img/cases/yearly-budget.webp",
-    accent: "#FFB23F",
+    accent: "#E07B00",
     tone: "#101320",
   },
   {
@@ -237,7 +237,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "cost per acquisition",
     timeline: "8 weeks",
     image: "/img/cases/investing-app.webp",
-    accent: "#9EC5FF",
+    accent: "#0A84D6",
     tone: "#0c1016",
   },
   {
@@ -258,7 +258,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "status calls",
     timeline: "4 weeks",
     image: "/img/cases/insurance-claims.webp",
-    accent: "#F9486B",
+    accent: "#E5385B",
     tone: "#170f12",
   },
   {
@@ -279,7 +279,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "qualified enquiries",
     timeline: "5 weeks",
     image: "/img/cases/corporate-manufacturing.webp",
-    accent: "#BED817",
+    accent: "#1F4FFF",
     tone: "#12140f",
   },
   {
@@ -300,7 +300,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "induction completion",
     timeline: "4 weeks",
     image: "/img/cases/training-healthcare.webp",
-    accent: "#9EC5FF",
+    accent: "#0A84D6",
     tone: "#0d1118",
   },
   {
@@ -321,7 +321,7 @@ export const caseStudies: CaseStudy[] = [
     metricLabel: "demo requests",
     timeline: "3 weeks",
     image: "/img/cases/animation-fintech.webp",
-    accent: "#7CF0C8",
+    accent: "#0E9F7E",
     tone: "#0b1214",
   },
 ];

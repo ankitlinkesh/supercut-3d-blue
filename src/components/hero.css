@@ -18,10 +18,10 @@
 .hero__title { margin-top: 18px; font-size: clamp(3.2rem, 8.6vw, 10.5rem); }
 .hero__line { display: block; overflow: hidden; padding-bottom: 0.04em; }
 .hero__line > span { display: block; }
-.hero__line--1 { padding-left: 0.9em; color: transparent; -webkit-text-stroke: 1.5px var(--paper); }
-.hero__line--2 > span { color: var(--lime); }
+.hero__line--1 { padding-left: 0.9em; color: transparent; -webkit-text-stroke: 1.5px var(--text); }
+.hero__line--2 > span { color: var(--blue); }
 .hero__bottom { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px; margin-top: clamp(24px, 4vh, 48px); }
-.hero__sub { max-width: 30rem; font-size: clamp(1rem, 1.25vw, 1.2rem); line-height: 1.45; color: #c9c6cf; }
+.hero__sub { max-width: 30rem; font-size: clamp(1rem, 1.25vw, 1.2rem); line-height: 1.45; color: var(--soft); }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 10px; }
 
 /* "One lens. Five ways to tell it." — the five film types, linked into Services */
@@ -30,21 +30,21 @@
   padding-top: 14px; padding-bottom: 16px; border-top: 1px solid var(--line);
 }
 .hero__lens { flex: none; font-size: 0.95rem; font-weight: 700; line-height: 1.15; text-transform: uppercase; letter-spacing: 0.02em; }
-.hero__lens em { font-style: normal; color: var(--lime); }
+.hero__lens em { font-style: normal; color: var(--blue); }
 .hero__types { list-style: none; margin: 0 0 0 auto; padding: 0; display: flex; flex: 1; justify-content: space-between; max-width: 980px; }
 .hero__types a {
-  display: inline-flex; align-items: baseline; gap: 8px; padding: 8px 2px; color: var(--paper); text-decoration: none;
+  display: inline-flex; align-items: baseline; gap: 8px; padding: 8px 2px; color: var(--text); text-decoration: none;
   font-size: clamp(1rem, 1.35vw, 1.3rem); font-weight: 600; white-space: nowrap;
-  background: linear-gradient(var(--lime), var(--lime)) 0 100% / 0 2px no-repeat; transition: background-size 0.4s var(--ease), color 0.3s;
+  background: linear-gradient(var(--blue), var(--blue)) 0 100% / 0 2px no-repeat; transition: background-size 0.4s var(--ease), color 0.3s;
 }
-.hero__types a span { font-size: 0.7em; color: var(--lime); font-variant-numeric: tabular-nums; }
-.hero__types a:hover, .hero__types a:focus-visible { color: var(--lime); background-size: 100% 2px; }
+.hero__types a span { font-size: 0.7em; color: var(--blue); font-variant-numeric: tabular-nums; }
+.hero__types a:hover, .hero__types a:focus-visible { color: var(--blue); background-size: 100% 2px; }
 
 .hero__end {
   position: absolute; left: var(--gutter); bottom: 14vh; font-size: clamp(2.4rem, 6vw, 6.4rem);
   opacity: 0; pointer-events: none;
 }
-.hero__shade { position: absolute; inset: 0; background: var(--ink); opacity: 0; pointer-events: none; }
+.hero__shade { position: absolute; inset: 0; background: var(--base); opacity: 0; pointer-events: none; }
 
 @media (max-width: 900px) {
   .hero { height: 340vh; }

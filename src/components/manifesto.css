@@ -11,7 +11,7 @@
   letter-spacing: -0.03em;
   text-wrap: pretty;
 }
-.mf__w.is-hi { color: var(--lime); font-style: italic; font-weight: 400; }
+.mf__w.is-hi { color: var(--blue); font-style: italic; font-weight: 400; }
 .mf__facts {
   grid-column: 2;
   display: grid;
@@ -21,7 +21,7 @@
   padding-top: 24px;
   border-top: 1px solid var(--line);
 }
-.mf__facts dd { margin-top: 10px; font-size: 15px; color: #c9c6cf; max-width: 22ch; }
+.mf__facts dd { margin-top: 10px; font-size: 15px; color: var(--soft); max-width: 22ch; }
 @media (max-width: 800px) {
   .mf { grid-template-columns: 1fr; }
   .mf__facts { grid-column: 1; grid-template-columns: 1fr; }

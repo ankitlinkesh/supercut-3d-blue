@@ -12,8 +12,8 @@
   transition: transform 0.6s var(--ease), color 0.4s;
 }
 .sv__line { font-size: 15px; color: var(--mute); max-width: 32ch; transition: color 0.4s; }
-.sv__row:hover .sv__name, .sv__row.is-open .sv__name { transform: translateX(14px); color: var(--lime); }
-.sv__row:hover .sv__line { color: var(--paper); }
+.sv__row:hover .sv__name, .sv__row.is-open .sv__name { transform: translateX(14px); color: var(--blue); }
+.sv__row:hover .sv__line { color: var(--text); }
 .sv__plus { position: relative; width: 22px; height: 22px; justify-self: end; }
 .sv__plus::before, .sv__plus::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: currentColor; transition: transform 0.5s var(--ease); }
 .sv__plus::after { transform: rotate(90deg); }
@@ -25,7 +25,7 @@
 .sv__thumb { grid-column: 2; width: 100%; max-width: 300px; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 4px; margin-bottom: 20px; }
 .sv__formats { grid-column: 3; display: flex; flex-direction: column; }
 .sv__formats li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
-.sv__formats li::before { content: "↳ "; color: var(--lime); }
+.sv__formats li::before { content: "↳ "; color: var(--blue); }
 .sv__cta { grid-column: 3; justify-self: start; margin: 16px 0 24px; }
 
 @media (max-width: 900px) {

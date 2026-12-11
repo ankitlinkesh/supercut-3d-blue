@@ -1,7 +1,7 @@
 .cs3 {
   position: relative;
   overflow: clip;
-  background: var(--ink);
+  background: var(--base);
   border-top: 1px solid var(--line);
   padding-bottom: clamp(64px, 8vw, 120px);
   transition: background-color 0.4s;
@@ -88,7 +88,7 @@
 .cs3__arrows button:hover,
 .cs3__arrows button:focus-visible {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--base);
   box-shadow: none;
 }
 
@@ -113,7 +113,7 @@
 .cs3__pill {
   padding: 5px 8px;
   background: var(--accent);
-  color: var(--ink);
+  color: var(--base);
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -144,7 +144,7 @@
   text-transform: uppercase;
   color: var(--accent);
 }
-.cs3__fact dd { font-size: 13.5px; line-height: 1.55; color: #cfccd5; }
+.cs3__fact dd { font-size: 13.5px; line-height: 1.55; color: var(--soft); }
 
 .cs3__fact--result {
   border-left: 3px solid var(--accent);
@@ -166,7 +166,7 @@
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--paper);
+  color: var(--text);
 }
 .cs3__result-text { display: block; margin-top: 7px; }
 
@@ -189,8 +189,8 @@
   color: var(--mute);
   transition: color 0.3s, padding 0.4s var(--ease);
 }
-.cs3__index button:hover { color: var(--paper); padding-left: 6px; }
-.cs3__index button.is-active { color: var(--paper); }
+.cs3__index button:hover { color: var(--text); padding-left: 6px; }
+.cs3__index button.is-active { color: var(--text); }
 .cs3__idx {
   font-family: var(--mono);
   font-size: 10px;
@@ -214,8 +214,8 @@
   background: #000;
   transform-origin: center center;
   transition: transform 0.65s var(--ease), opacity 0.45s linear;
-  outline: 1px solid rgba(238, 236, 229, 0.18);
-  box-shadow: 0 40px 70px -40px #000;
+  outline: 1px solid var(--line);
+  box-shadow: 0 40px 70px -40px rgba(11, 27, 63, 0.45);
 }
 .cs3__card.is-on { outline-color: var(--card-accent); outline-offset: 5px; }
 .cs3__card img { width: 100%; height: 100%; object-fit: cover; }

@@ -42,13 +42,13 @@ export const CameraModel = forwardRef<
     const nodes: Record<string, THREE.Object3D> = {};
 
     // Finish: satin anodised black body, bright glass, matte rubber details.
-    const body = new THREE.MeshStandardMaterial({ color: "#2a2a31", metalness: 0.85, roughness: 0.28, envMapIntensity: envIntensity });
+    const body = new THREE.MeshStandardMaterial({ color: "#2b3554", metalness: 0.85, roughness: 0.28, envMapIntensity: envIntensity });
     const glass = new THREE.MeshPhysicalMaterial({
       color: "#1a1830", metalness: 0.2, roughness: 0.03, clearcoat: 1, clearcoatRoughness: 0.02,
       iridescence: 1, iridescenceIOR: 1.6, iridescenceThicknessRange: [200, 600], envMapIntensity: envIntensity * 1.6,
     });
     const rubber = new THREE.MeshStandardMaterial({ color: "#18181c", metalness: 0.2, roughness: 0.65, envMapIntensity: envIntensity * 0.6 });
-    const accent = new THREE.MeshStandardMaterial({ color: "#bed817", metalness: 0.3, roughness: 0.35, envMapIntensity: envIntensity });
+    const accent = new THREE.MeshStandardMaterial({ color: "#1f4fff", metalness: 0.3, roughness: 0.35, envMapIntensity: envIntensity });
 
     model.traverse((o) => {
       nodes[o.name] = o;
